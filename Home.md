@@ -5,6 +5,8 @@ in the hypothalamus, the second is located in the anterior pituitary.
 Two integrate-and-fire schemes are used to describe the pulse generator mechanisms. 
 Depending on their firing thresholds and on the coupling gains, the system exhibits a variety of periodic or quasi-periodic behaviors.
 
+
+
 ## Simulations
 The depository contains a MATLAB program for simulating and drawing hormonal profiles.
 The simulations are illustrated with figures pic01.png, pic02.png, pic03.png given in Images folder.
