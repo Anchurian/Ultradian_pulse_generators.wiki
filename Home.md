@@ -46,6 +46,58 @@ F(V)  = \lambda V\,\exp(-\lambda V +1).
 ~~~
 Here $\lambda>0$ is  a constant parameter.
 
+These equations define a mapping
+~~~math
+G_{p}\;:\; I(t) \mapsto x(t)
+~~~
+with a vector of parameters
+~~~math
+p = \{\, I_0,\; V_0,\; \alpha,\; \lambda,\; \mu,\; k, \; \Delta \,\}.
+~~~
+
+## Mathematical model of a regulation loop consisting of three hormones
+
+Let $x(t)$, $y(t)$, $z(t)$ be serum concentrations of the hypothalamic, pituitary 
+and target gland hormones, respectively.
+
+#### Hypothalamic pulse generator.
+Use a pulse generator described in the previous section with a vector of parameters $p_1$:
+~~~math
+G_{p_1}\;:\; I_1(t) \mapsto x(t),\quad  p_1 = \{\, I_0^{(1)},\; V_0^{(1)},\; \alpha_1,\; \lambda_1,\; \mu_1,\; k_1, \; \Delta_1 \,\}.
+~~~
+The input function $I_1(t)$ is 
+~~~math
+I_1(t) = (1+H(t))\, L_1(z(t)).
+~~~
+\end{equation}
+and contains two components: a modulating input, $H(t)$, and an inhibitory input, $L_1(z(t))$.
+The feedback function $L_1(z)$ obeys Michaelis-Menten  kinetics 
+~~~math
+L_1(z)  = \frac{1}{1 + z/h_1},
+~~~
+where $h_1>0$ is a parameter.
+The function $H(t)$ is the modulating input from the suprachiasmatic nucleus of the hypothalamus.
+In the simplest case it can be chosen harmonic.
+
+#### Pituitary pulse generator.
+Consider the pulse generator with a vector of parameters $p_2$
+~~~math
+G_{p_2}\;:\; I_2(t) \mapsto y(t),\quad  p_2 = \{\, I_0^{(2)},\; V_0^{(2)},\; \alpha_2,\;\lambda_2,\; \mu_2,\;  k_2, \; \Delta_2 \,\}.
+~~~
+The input function $I_2(t)$ is 
+~~~math
+I_2(t) =  x(t)\, L_2(z(t)),
+~~~
+where $x(t)$ is an excitatory input and and $L_2(z(t))$ is an inhibitory input described by a decreasing positive function,
+which can also be taken Michaeles-Menten.
+
+#### Target gland hormonal release.   
+Suppose that the target hormone is released continuously, following a linear differential equation
+~~~math
+\dot z = -\alpha_3 z + k_3 y,
+~~~
+where $\alpha_3$, $k_3$ are positive parameters.
+
 ## Simulations
 The depository contains a MATLAB program for simulating and drawing hormonal profiles.
 The simulations are illustrated with figures pic01.png, pic02.png, pic03.png given in Images folder.
