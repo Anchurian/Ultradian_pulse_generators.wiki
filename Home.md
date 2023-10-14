@@ -7,6 +7,9 @@ Depending on their firing thresholds and on the coupling gains, the system exhib
 
 ## Schematic representation of a hormonal axis
 ![](https://github.com/Anchurian/Ultradian_pulse_generators/blob/main/Images/scheme.png)
+Arrows and bar-headed lines indicate excitatory and inhibitory connections, respectively.
+Here $H(t)$ is the input from the suprachiasmatic nucleus (SCN) of the hypothalamus,
+$x(t)$, $y(t)$, $z(t)$ are serum concentrations of the hypothalamic, pituitary and target gland hormones, respectively.
 
 ## Simulations
 The depository contains a MATLAB program for simulating and drawing hormonal profiles.
