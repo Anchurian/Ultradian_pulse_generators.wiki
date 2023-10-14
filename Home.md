@@ -5,7 +5,7 @@ in the hypothalamus, the second is located in the anterior pituitary.
 Two integrate-and-fire schemes are used to describe the pulse generator mechanisms. 
 Depending on their firing thresholds and on the coupling gains, the system exhibits a variety of periodic or quasi-periodic behaviors.
 
-
+![](https://github.com/Anchurian/Ultradian_pulse_generators/blob/main/Images/scheme.png)
 
 ## Simulations
 The depository contains a MATLAB program for simulating and drawing hormonal profiles.
